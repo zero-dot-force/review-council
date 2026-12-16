@@ -2,10 +2,10 @@
 #
 # .github/scripts/check_module.py checks that agents, commands and skills
 # have the frontmatter Lola needs, that all frontmatter parses, and that
-# relative Markdown links resolve. Dewey learnings PRs and gh-hud toolkit
+# relative Markdown links resolve. Dewey learnings PRs and toolkit
 # rollouts skip it (jflowers/ship's pr-scope.yml). "CI OK" is the required
 # check on main (safe-settings in zero-dot-force/.github), so nothing
-# merges, by hand or by gh-hud's auto-merge, until it passes.
+# merges, by hand or by auto-merge, until it passes.
 name: CI
 
 on:
@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # Decides whether Check module must run: Dewey learnings PRs and gh-hud
+  # Decides whether Check module must run: Dewey learnings PRs and
   # toolkit rollouts skip it; everything else runs it.
   scope:
     uses: jflowers/ship/.github/workflows/pr-scope.yml@3b0ce8bf47183be402df9eaec16644c213eee5f7 # v0.12.0
