@@ -24,7 +24,7 @@ jobs:
   # Decides whether Check module must run: Dewey learnings PRs and
   # toolkit rollouts skip it; everything else runs it.
   scope:
-    uses: jflowers/ship/.github/workflows/pr-scope.yml@3b0ce8bf47183be402df9eaec16644c213eee5f7 # v0.12.0
+    uses: jflowers/ship/.github/workflows/pr-scope.yml@597a30fc38b5ed107fb7e51997a6911ff6266700 # v0.14.2
     permissions:
       contents: read
 
